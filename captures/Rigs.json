@@ -1,0 +1,1080 @@
+{
+  "layouts": [
+    {
+      "humanoid": {
+        "Hips": "Root/Bip001",
+        "LeftUpperLeg": "Root/Bip001/Bip001_Pelvis/Bip001_L_Thigh",
+        "RightUpperLeg": "Root/Bip001/Bip001_Pelvis/Bip001_R_Thigh",
+        "LeftLowerLeg": "Root/Bip001/Bip001_Pelvis/Bip001_L_Thigh/Bip001_L_Calf",
+        "RightLowerLeg": "Root/Bip001/Bip001_Pelvis/Bip001_R_Thigh/Bip001_R_Calf",
+        "LeftFoot": "Root/Bip001/Bip001_Pelvis/Bip001_L_Thigh/Bip001_L_Calf/Bip001_L_Foot",
+        "RightFoot": "Root/Bip001/Bip001_Pelvis/Bip001_R_Thigh/Bip001_R_Calf/Bip001_R_Foot",
+        "Spine": "Root/Bip001/Bip001_Pelvis/Bip001_Spine",
+        "Chest": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1",
+        "Neck": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_Neck",
+        "Head": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_Neck/Bip001_Head",
+        "LeftShoulder": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle",
+        "RightShoulder": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle",
+        "LeftUpperArm": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm",
+        "RightUpperArm": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm",
+        "LeftLowerArm": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm",
+        "RightLowerArm": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm",
+        "LeftHand": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand",
+        "RightHand": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand",
+        "LeftToes": "Root/Bip001/Bip001_Pelvis/Bip001_L_Thigh/Bip001_L_Calf/Bip001_L_Foot/Bip001_L_Toe0",
+        "RightToes": "Root/Bip001/Bip001_Pelvis/Bip001_R_Thigh/Bip001_R_Calf/Bip001_R_Foot/Bip001_R_Toe0",
+        "UpperChest": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2"
+      },
+      "named": {
+        "LeftFinger0.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger0",
+        "LeftFinger0.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger0/Bip001_L_Finger01",
+        "LeftFinger0.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger0/Bip001_L_Finger01/Bip001_L_Finger02",
+        "LeftFinger1.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger1",
+        "LeftFinger1.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger1/Bip001_L_Finger11",
+        "LeftFinger1.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger1/Bip001_L_Finger11/Bip001_L_Finger12",
+        "LeftFinger2.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger2",
+        "LeftFinger2.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger2/Bip001_L_Finger21",
+        "LeftFinger2.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger2/Bip001_L_Finger21/Bip001_L_Finger22",
+        "LeftFinger3.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger3",
+        "LeftFinger3.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger3/Bip001_L_Finger31",
+        "LeftFinger3.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger3/Bip001_L_Finger31/Bip001_L_Finger32",
+        "LeftFinger4.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger4",
+        "LeftFinger4.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger4/Bip001_L_Finger41",
+        "LeftFinger4.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_L_Clavicle/Bip001_L_UpperArm/Bip001_L_Forearm/Bip001_L_Hand/Bip001_L_Finger4/Bip001_L_Finger41/Bip001_L_Finger42",
+        "RightFinger0.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger0",
+        "RightFinger0.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger0/Bip001_R_Finger01",
+        "RightFinger0.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger0/Bip001_R_Finger01/Bip001_R_Finger02",
+        "RightFinger1.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger1",
+        "RightFinger1.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger1/Bip001_R_Finger11",
+        "RightFinger1.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger1/Bip001_R_Finger11/Bip001_R_Finger12",
+        "RightFinger2.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger2",
+        "RightFinger2.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger2/Bip001_R_Finger21",
+        "RightFinger2.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger2/Bip001_R_Finger21/Bip001_R_Finger22",
+        "RightFinger3.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger3",
+        "RightFinger3.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger3/Bip001_R_Finger31",
+        "RightFinger3.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger3/Bip001_R_Finger31/Bip001_R_Finger32",
+        "RightFinger4.0": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger4",
+        "RightFinger4.1": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger4/Bip001_R_Finger41",
+        "RightFinger4.2": "Root/Bip001/Bip001_Pelvis/Bip001_Spine/Bip001_Spine1/Bip001_Spine2/Bip001_R_Clavicle/Bip001_R_UpperArm/Bip001_R_Forearm/Bip001_R_Hand/Bip001_R_Finger4/Bip001_R_Finger41/Bip001_R_Finger42"
+      }
+    }
+  ],
+  "observations": [
+    {
+      "log": "dbgview.log",
+      "capture": "1",
+      "generation": 1,
+      "model": "chr_0035_liino",
+      "layout": 0,
+      "nodes": 637
+    },
+    {
+      "log": "dbgview.log",
+      "capture": "1",
+      "generation": 2,
+      "model": "chr_0034_typhoea",
+      "layout": 0,
+      "nodes": 649
+    },
+    {
+      "log": "dbgview.log",
+      "capture": "1",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "dbgview.log",
+      "capture": "1",
+      "generation": 4,
+      "model": "chr_0025_ardelia",
+      "layout": 0,
+      "nodes": 521
+    },
+    {
+      "log": "dbgview.log",
+      "capture": "2",
+      "generation": 5,
+      "model": "chr_0035_liino",
+      "layout": 0,
+      "nodes": 651
+    },
+    {
+      "log": "F8-20261226-151534-17580-1.log",
+      "capture": "1",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-151632-17580-2.log",
+      "capture": "2",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-152053-17580-3.log",
+      "capture": "3",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-152530-17580-4.log",
+      "capture": "4",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-162506-17580-5.log",
+      "capture": "5",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-184837-29424-1.log",
+      "capture": "1",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-184912-29424-2.log",
+      "capture": "2",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-184941-29424-3.log",
+      "capture": "3",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-184954-29424-4.log",
+      "capture": "4",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-185015-29424-5.log",
+      "capture": "5",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-185117-29424-6.log",
+      "capture": "6",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-185145-29424-7.log",
+      "capture": "7",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-185204-29424-8.log",
+      "capture": "8",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-191531-29424-9.log",
+      "capture": "9",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-191659-29424-10.log",
+      "capture": "10",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-192910-7664-1.log",
+      "capture": "1",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-192956-7664-2.log",
+      "capture": "2",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193000-7664-3.log",
+      "capture": "3",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193003-7664-4.log",
+      "capture": "4",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193007-7664-5.log",
+      "capture": "5",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193010-7664-6.log",
+      "capture": "6",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193014-7664-7.log",
+      "capture": "7",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193017-7664-8.log",
+      "capture": "8",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193022-7664-9.log",
+      "capture": "9",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193033-7664-10.log",
+      "capture": "10",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193049-7664-11.log",
+      "capture": "11",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193119-7664-12.log",
+      "capture": "12",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193124-7664-13.log",
+      "capture": "13",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193128-7664-14.log",
+      "capture": "14",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193131-7664-15.log",
+      "capture": "15",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193135-7664-16.log",
+      "capture": "16",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193153-7664-17.log",
+      "capture": "17",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193218-7664-18.log",
+      "capture": "18",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193242-7664-19.log",
+      "capture": "19",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193306-7664-20.log",
+      "capture": "20",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193346-7664-21.log",
+      "capture": "21",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-193431-7664-22.log",
+      "capture": "22",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194203-7664-23.log",
+      "capture": "23",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194206-7664-24.log",
+      "capture": "24",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194211-7664-25.log",
+      "capture": "25",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194216-7664-26.log",
+      "capture": "26",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194220-7664-27.log",
+      "capture": "27",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194223-7664-28.log",
+      "capture": "28",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194245-7664-29.log",
+      "capture": "29",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194249-7664-30.log",
+      "capture": "30",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194318-7664-31.log",
+      "capture": "31",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194322-7664-32.log",
+      "capture": "32",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-194817-7664-33.log",
+      "capture": "33",
+      "generation": 2,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195652-31868-1.log",
+      "capture": "1",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195704-31868-2.log",
+      "capture": "2",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195708-31868-3.log",
+      "capture": "3",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195712-31868-4.log",
+      "capture": "4",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195716-31868-5.log",
+      "capture": "5",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195720-31868-6.log",
+      "capture": "6",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195724-31868-7.log",
+      "capture": "7",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195738-31868-8.log",
+      "capture": "8",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195742-31868-9.log",
+      "capture": "9",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195802-31868-10.log",
+      "capture": "10",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-195802-31868-10.log",
+      "capture": "10",
+      "generation": 2,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195831-31868-11.log",
+      "capture": "11",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195855-31868-12.log",
+      "capture": "12",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195918-31868-13.log",
+      "capture": "13",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195921-31868-14.log",
+      "capture": "14",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195925-31868-15.log",
+      "capture": "15",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195929-31868-16.log",
+      "capture": "16",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195933-31868-17.log",
+      "capture": "17",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195938-31868-18.log",
+      "capture": "18",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-195943-31868-19.log",
+      "capture": "19",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200143-31868-20.log",
+      "capture": "20",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200147-31868-21.log",
+      "capture": "21",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200150-31868-22.log",
+      "capture": "22",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200155-31868-23.log",
+      "capture": "23",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200159-31868-24.log",
+      "capture": "24",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200203-31868-25.log",
+      "capture": "25",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200228-31868-26.log",
+      "capture": "26",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200232-31868-27.log",
+      "capture": "27",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200236-31868-28.log",
+      "capture": "28",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200241-31868-29.log",
+      "capture": "29",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200245-31868-30.log",
+      "capture": "30",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200250-31868-31.log",
+      "capture": "31",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200255-31868-32.log",
+      "capture": "32",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200418-31868-33.log",
+      "capture": "33",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200421-31868-34.log",
+      "capture": "34",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200425-31868-35.log",
+      "capture": "35",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200428-31868-36.log",
+      "capture": "36",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200432-31868-37.log",
+      "capture": "37",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200436-31868-38.log",
+      "capture": "38",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200441-31868-39.log",
+      "capture": "39",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200649-31868-40.log",
+      "capture": "40",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-200711-31868-41.log",
+      "capture": "41",
+      "generation": 4,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203636-6948-1.log",
+      "capture": "1",
+      "generation": 1,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 569
+    },
+    {
+      "log": "F8-20261226-203706-6948-2.log",
+      "capture": "2",
+      "generation": 2,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203922-6948-3.log",
+      "capture": "3",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203942-6948-4.log",
+      "capture": "4",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203945-6948-5.log",
+      "capture": "5",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203949-6948-6.log",
+      "capture": "6",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203953-6948-7.log",
+      "capture": "7",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-203957-6948-8.log",
+      "capture": "8",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-204001-6948-9.log",
+      "capture": "9",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-204019-6948-10.log",
+      "capture": "10",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-204052-6948-11.log",
+      "capture": "11",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-204111-6948-12.log",
+      "capture": "12",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-204444-6948-13.log",
+      "capture": "13",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205119-6948-14.log",
+      "capture": "14",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205122-6948-15.log",
+      "capture": "15",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205126-6948-16.log",
+      "capture": "16",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205129-6948-17.log",
+      "capture": "17",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205133-6948-18.log",
+      "capture": "18",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205137-6948-19.log",
+      "capture": "19",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205239-6948-20.log",
+      "capture": "20",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205259-6948-21.log",
+      "capture": "21",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205301-6948-22.log",
+      "capture": "22",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205304-6948-23.log",
+      "capture": "23",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205307-6948-24.log",
+      "capture": "24",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205319-6948-25.log",
+      "capture": "25",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205322-6948-26.log",
+      "capture": "26",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205326-6948-27.log",
+      "capture": "27",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205329-6948-28.log",
+      "capture": "28",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205333-6948-29.log",
+      "capture": "29",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205338-6948-30.log",
+      "capture": "30",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-205431-6948-31.log",
+      "capture": "31",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    },
+    {
+      "log": "F8-20261226-210933-6948-32.log",
+      "capture": "32",
+      "generation": 3,
+      "model": "chr_0032_lizhiyan",
+      "layout": 0,
+      "nodes": 754
+    }
+  ]
+}

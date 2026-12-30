@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ActionMod · 右臂 IK 离线回放</title>
+<style>
+:root{color-scheme:light dark;--bg:#f4f6f8;--panel:white;--ink:#192735;--soft:#506376;--line:#d9e0e8;--raw:#61718a;--ik:#007269;--target:#aa5900}
+@media(prefers-color-scheme:dark){:root{--bg:#0e1218;--panel:#181e26;--ink:#e7eef7;--soft:#a8b9cc;--line:#303a46;--raw:#94a5be;--ik:#58e0c1;--target:#ffc367}}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:clamp(14px,4vw,42px);max-width:1020px;background:var(--bg);color:var(--ink);font:15px/1.6 "Microsoft YaHei UI",system-ui,sans-serif;font-variant-numeric:tabular-nums}
+header,.row,nav,.legend{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center}
+header,.row{justify-content:space-between}
+h1{font-size:clamp(19px,3vw,26px);font-weight:600;margin:0}
+small,footer{color:var(--soft);font-size:13px}strong{color:var(--ik)}
+header{margin-bottom:18px}section{border:1px solid var(--line);background:var(--panel);border-radius:14px;overflow:hidden}
+canvas{display:block;width:100%}#view{height:clamp(290px,47vh,510px);touch-action:pan-y;cursor:grab}
+.row,.legend,nav{padding:12px 18px}
+.legend{font-size:14px;border-bottom:1px solid var(--line)}
+.legend span:last-child{margin-left:auto;color:var(--soft)}
+nav{border-top:1px solid var(--line);gap:8px}
+button,select{font:inherit;min-height:38px;color:var(--ink);background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:5px 11px;cursor:pointer}
+#play{background:var(--ik);border-color:var(--ik);color:var(--panel);min-width:70px}
+button:disabled{opacity:.4}button:hover,select:hover{border-color:var(--ik)}
+nav label{margin-left:auto;color:var(--soft)}
+input{accent-color:var(--ik)}#cursor{width:100%;margin:0}#weights{height:44px}
+#angle{width:110px;vertical-align:middle}#track{margin:0 18px 10px}
+#frame{font-size:16px}footer{margin-top:12px}
+@media(max-width:570px){nav label,.legend span:last-child{margin:0}.row,.legend,nav{gap:7px 10px;padding:10px 12px}#track{margin:0 12px 8px}#angle{width:78px}}
+</style>
+<header><div><small>ActionMod &nbsp; / &nbsp; F8 &nbsp; / &nbsp; 离线</small><h1>右臂 IK 逐帧回放</h1></div>
+<select id="rig" aria-label="选择采集片段"></select></header>
+<section>
+<div class="legend"><span style="color:var(--raw)">┄ 原动画</span><strong>━ 混合后</strong><span style="color:var(--target)">＋ 目标</span>
+<span>视角 <input aria-label="视角" type="range" id="angle" min="-180" max="180" value="32"></span></div>
+<canvas id="view" aria-label="肩、肘和腕的三维正交投影"></canvas>
+<div class="row"><span id="frame"></span><strong id="weight"></strong><small id="dist"></small></div>
+<div id="track"><canvas id="weights" aria-label="混合权重曲线"></canvas><input id="cursor" type="range" aria-label="采样帧" min="0" value="0"></div>
+<nav><button id="play" type="button">播放</button><button id="prev" type="button">上一帧</button><button id="next" type="button">下一帧</button>
+<select aria-label="回放速度" id="speed"><option value=".25">0.25×</option><option value=".5" selected>0.5×</option><option value="1">1×</option></select>
+<label><input id="trail" type="checkbox" checked> 腕部轨迹</label></nav></section>
+<footer id="info"></footer>
+<script>
+(()=>{
+const clips=/*NUMERIC_CLIPS*/[];
+const el=id=>document.getElementById(id);
+const rig=el('rig'),bar=el('cursor'),view=el('view'),angle=el('angle'),play=el('play');
+const style=getComputedStyle(document.documentElement);
+const color=name=>style.getPropertyValue('--'+name).trim();
+function prepare(id){
+ const c=el(id),w=c.clientWidth,h=c.clientHeight,ratio=window.devicePixelRatio||1;
+ c.width=Math.round(w*ratio);c.height=Math.round(h*ratio);
+ const ctx=c.getContext('2d');ctx.scale(ratio,ratio);ctx.lineJoin=ctx.lineCap='round';
+ return [ctx,w,h];
+}
+let current=0,timer=0;
+for(const [i,list] of clips.entries()){
+ const opt=document.createElement('option');
+ opt.textContent='骨架 '+(i+1)+'　'+list[0][0]+'–'+list.at(-1)[0]+' 帧';
+ opt.value=i;rig.appendChild(opt);
+}
+function draw(){
+ const src=clips[+rig.value],frame=src[current];
+ const [id,dt,weight,be,bw,target,pe,pw,clamp]=frame;
+ const [ctx,w,h]=prepare('view'),r=+angle.value*Math.PI/180,cs=Math.cos(r),sn=Math.sin(r);
+ const root=[0,0,0],points=src.flatMap(f=>f.slice(3,8)).concat([root]);
+ function raw([x,y,z]){return [cs*x+sn*z, -y*.985+(cs*z-sn*x)*.17]}
+ const xs=points.map(p=>raw(p)[0]),ys=points.map(p=>raw(p)[1]);
+ const x0=Math.min(...xs),x1=Math.max(...xs),y0=Math.min(...ys),y1=Math.max(...ys);
+ const s=Math.min((w-74)/Math.max(.38,x1-x0),(h-86)/Math.max(.32,y1-y0));
+ const proj=p=>{const [x,y]=raw(p);return [w/2+s*(x-(x0+x1)/2),h/2+s*(y-(y0+y1)/2)]};
+ const line=(arr,key,width,dash=[],alpha=1)=>{
+  ctx.strokeStyle=color(key);ctx.lineWidth=width;ctx.setLineDash(dash);ctx.globalAlpha=alpha;ctx.beginPath();
+  arr.forEach(([x,y],i)=>i?ctx.lineTo(x,y):ctx.moveTo(x,y));ctx.stroke();ctx.setLineDash([]);ctx.globalAlpha=1;
+ };
+ const dot=(point,key,size)=>{
+  ctx.beginPath();ctx.fillStyle=color(key);ctx.arc(...proj(point),size,0,Math.PI*2);ctx.fill();
+ };
+ const [ox,oy]=proj(root),d=s*.1;
+ for(let x=ox%d;x<w;x+=d)line([[x,0],[x,h]],'line',1,[],.5);
+ for(let y=oy%d;y<h;y+=d)line([[0,y],[w,y]],'line',1,[],.5);
+ if(el('trail').checked){
+  let start=current;
+  while(start>0&&start>current-25&&src[start][0]===src[start-1][0]+1) --start;
+  for(const [j,key] of [[4,'raw'],[7,'ik']])line(src.slice(start,current+1).map(f=>proj(f[j])),key,2,[],.43);
+ }
+ line([root,be,bw].map(proj),'raw',4,[7,6]);
+ dot(be,'raw',6);dot(bw,'raw',6);
+ line([root,pe,pw].map(proj),'ik',5);dot(pe,'ik',7);dot(pw,'ik',7);dot(root,'ink',7);
+ dot(pe,'panel',3);dot(root,'panel',3);
+ const [tx,ty]=proj(target);
+ line([[tx-10,ty],[tx+10,ty]],'target',2.4);line([[tx,ty-10],[tx,ty+10]],'target',2.4);
+ ctx.font='13px system-ui';ctx.fillStyle=color('soft');ctx.fillText('肩',ox-6,oy-16);
+ line([[16,h-21],[16+d,h-21]],'soft',1.5);ctx.fillText('0.1 单位',22+d,h-16);
+ const gap=Math.hypot(...pw.map((v,i)=>v-target[i]));
+ el('frame').textContent='帧 '+id+'　'+(current+1)+' / '+src.length;
+ el('weight').textContent='权重 '+weight.toFixed(3);
+ el('dist').textContent='腕与目标距离 '+gap.toFixed(5)+(clamp?' · 限幅':'');
+ el('prev').disabled=current===0;el('next').disabled=current===src.length-1;
+ const [t,tw,th]=prepare('weights'),x=i=>8+i*(tw-16)/Math.max(1,src.length-1);
+ for(let i=0;i<src.length;++i){
+  t.fillStyle=color('ik');t.globalAlpha=i===current ? 1 : .34;
+  t.fillRect(x(i)-(x(1)-x(0))*.43,th-2,(x(1)-x(0))*.86,-1-src[i][2]*(th-5));
+  if(i>0&&src[i][0]!==src[i-1][0]+1){t.globalAlpha=1;t.fillStyle=color('target');t.fillRect((x(i)+x(i-1))/2,0,2,th)}
+ }
+ t.globalAlpha=1;t.fillStyle=color('ink');t.fillRect(x(current)-1,0,2,th);
+ bar.value=current;
+ el('info').textContent='相对右肩的坐标，按原始 QPC 间隔回放。'+
+ (src.some((f,i)=>i&&f[0]!==src[i-1][0]+1)?'橙色竖线标记缺帧，不做插值。':'')+
+ '基线取自旧版 SMC.CompleteJob.after，父坐标朝向由样本拟合。IK 与恢复只在测试进程中运行。';
+}
+function stop(){clearTimeout(timer);timer=0;play.textContent='播放'}
+function goto(i){stop();current=Math.max(0,Math.min(clips[+rig.value].length-1,i));draw()}
+function choose(){const src=clips[+rig.value];bar.max=src.length-1;goto(Math.max(0,src.findIndex(f=>f[2]>=.98)))}
+function schedule(){
+ const src=clips[+rig.value];
+ if(current>=src.length-1){stop();return}
+ timer=setTimeout(()=>{current++;draw();schedule()},1000*src[current+1][1]/Number(el('speed').value));
+}
+play.onclick=()=>{if(timer){stop();return}if(current===+bar.max)goto(0);play.textContent='暂停';schedule()};
+rig.onchange=choose;bar.oninput=()=>goto(+bar.value);
+el('next').onclick=()=>goto(current+1);el('prev').onclick=()=>goto(current-1);
+angle.oninput=draw;el('trail').onchange=draw;
+let anchor;
+view.onpointerdown=e=>{anchor=[e.clientX,+angle.value];view.setPointerCapture(e.pointerId)};
+view.onpointermove=e=>{if(anchor){angle.value=((anchor[1]+e.clientX-anchor[0]+900)%360)-180;draw()}};
+view.onlostpointercapture=()=>anchor=null;
+window.addEventListener('resize',draw);
+window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change',draw);
+rig.value=clips.length-1;choose();
+})();
+</script></html>
